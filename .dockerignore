@@ -1,0 +1,2 @@
+# Ignore local JS client artifacts in src (user wanted only JSON in src)
+src/*.js

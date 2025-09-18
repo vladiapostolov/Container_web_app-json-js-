@@ -1,0 +1,21 @@
+{
+  "app": {
+    "title": "Demo App",
+    "pages": [
+      {
+        "path": "/",
+        "elements": [
+          {
+            "type": "section",
+            "class": "hero",
+            "children": [
+              { "type": "h1", "text": "Welcome to the Demo App" },
+              { "type": "p", "text": "This page is generated from src/app.json and rendered by client-side JavaScript when available." },
+              { "type": "a", "text": "Learn more", "href": "https://example.com" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
